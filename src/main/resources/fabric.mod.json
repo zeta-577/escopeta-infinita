@@ -6,6 +6,6 @@
   "description": "Una escopeta crafteable con balas infinitas.",
   "license": "CC0-1.0",
   "environment": "*",
-  "entrypoints": { "main": ["com.escopeta.EscopetaMod"] },
+  "entrypoints": { "main": ["com.escopeta.EscopetaMod"], "client": ["com.escopeta.EscopetaCliente"] },
   "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
 }
